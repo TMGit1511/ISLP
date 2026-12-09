@@ -1,0 +1,35 @@
+
+Bước 3: Chạy bộ lệnh đẩy code lên GitHub
+
+
+# 1. Khởi tạo Git trong thư mục hiện tại
+git init
+
+# 2. Thêm toàn bộ file và thư mục con vào danh sách chờ
+git add .
+
+# 3. Lưu lại phiên bản kèm ghi chú
+git commit -m "Day thu muc len GitHub"
+
+# 4. Đổi tên nhánh chính thành main
+git branch -M main
+
+# 5. Kết nối thư mục với repository trên GitHub (thay link của bạn vào)
+git remote add origin https://github.com/TMGit1511/ISLP.git
+
+# 6. Đẩy toàn bộ dữ liệu lên GitHub
+git push -u origin main
+
+
+-----
+Để cập nhật lại file lên GitHub sau khi chỉnh sửa trên máy tính, bạn chỉ cần 
+
+
+# 1. Đưa toàn bộ file vừa chỉnh sửa/thêm mới vào danh sách chờ
+git add .
+
+# 2. Xác nhận lưu phiên bản mới kèm mô tả thay đổi
+git commit -m "Cap nhat noi dung file"
+
+# 3. Đẩy bản cập nhật mới nhất lên GitHub
+git push
